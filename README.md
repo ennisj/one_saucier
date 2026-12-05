@@ -11,7 +11,7 @@ onto the drive it's running from, no PC required. It also ships as
 **Windows and macOS apps** that can manage a local library and pair with your
 cabinets over your home network.
 
-**Current release: v0.6.0.** See the
+**Current release: v0.6.1.** See the
 [releases page](https://github.com/ennisj/one_saucier/releases) for what's
 new in each version.
 
@@ -141,7 +141,9 @@ An Archive.org account is required for downloads. Create one at
 The app is a universal binary. It runs natively on both Apple Silicon and
 Intel Macs, on **macOS 11 (Big Sur) or later**.
 
-1. Download `one_saucier_v<version>_macos.tar.gz` and unpack it.
+1. Download `one_saucier_v<version>_macos.tar.gz` and unpack it (for v0.6.1 only, the file is
+   `one_saucier_v0.6.1_macos_manual.tar.gz`: v0.6.0's built-in updater cannot install it, so a Mac on
+   v0.6.0 updates by hand this once).
 2. Move `one_saucier.app` wherever you like (**Applications** works) and
    open it (see the first-launch note below).
 3. The app keeps its settings, logs, and downloads in
